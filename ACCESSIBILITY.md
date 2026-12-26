@@ -6,10 +6,10 @@ other, and playing by ear is not an easier game.
 
 ## The first ten minutes
 
-1. In the main menu, open Practice, then Learn the sounds. Play the token, the
+1. In the main menu, open Help, then Learn the sounds. Play the token, the
    exit, and both challengers.
-2. Open Walking. Go to the exit on the right. Bump into things on purpose, and
-   press B to hear what is around you.
+2. In Options, open Practice, then Walking. Go to the exit on the right. Bump
+   into things on purpose, and press B to hear what is around you.
 3. Open Finding tokens. Follow the sparkle.
 4. Open Reading windups. A challenger stands next to you. Hold X just before
    each sound ends.

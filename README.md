@@ -23,7 +23,7 @@ and use:
 It speaks through JAWS, NVDA or another running screen reader, and uses
 Windows speech if there is none.
 
-New to the game? Open Practice, then Learn the sounds.
+New to the game? Open Help, then Learn the sounds.
 [ACCESSIBILITY.md](ACCESSIBILITY.md) teaches the whole game by ear.
 
 ## How to play
@@ -141,6 +141,17 @@ There are four kinds:
 They pay for everything as you do, and react only to what can be seen and
 heard.
 
+## Choose a game
+
+The main menu has these lines, in this order:
+
+1. **Play** starts the chosen game at once.
+2. **Game** chooses which one that is.
+3. **Options** has the choices of the custom walk and the practice.
+4. **High scores**, **Settings** and **Help** come last.
+
+The game remembers what you chose, also the next time you start it.
+
 ## Kinds of walks
 
 - **Walk the five sectors:** standard level.
@@ -152,8 +163,8 @@ heard.
   The higher score wins.
 - **Custom walk:** difficulty, number of sectors, moves, challengers at once
   or none, and the time limit.
-- **Practice:** walking, finding tokens, reading windups, one challenger, and
-  two challengers. There is no clock, and no try can be lost.
+- **Practice**, in Options: walking, finding tokens, reading windups, one
+  challenger, and two challengers. There is no clock, and no try can be lost.
 
 ## Settings
 
@@ -226,6 +237,7 @@ line](https://cli.github.com/).
 - `game.py`: the rules, with no sound, picture or keys
 
 - `engine.py`: the steady clock under the rules
+- `gamemenu.py`: the main menu, with the games and their options
 - `main.py`: this game's keys, words and use of sounds
 - `shell.py`: menus, speech, settings and the window
 - `sounds.py` and `waves.py`: every sound, made from arithmetic
