@@ -159,12 +159,25 @@ The game remembers what you chose, also the next time you start it.
 - **Challenging walk:** quicker challengers, with the advanced moves.
 - **Endless walk:** sector after sector, until all tries are gone. It starts
   easy and gets harder.
-- **Two players:** both walk through the same sectors, one after the other.
+- **Two players, one after the other:** both walk through the same sectors.
   The higher score wins.
 - **Custom walk:** difficulty, number of sectors, moves, challengers at once
   or none, and the time limit.
 - **Practice**, in Options: walking, finding tokens, reading windups, one
   challenger, and two challengers. There is no clock, and no try can be lost.
+
+## Options
+
+The Custom walk and the walk for two players use these. Practice uses the
+Difficulty. The other walks have settings of their own.
+
+- **Difficulty:** easy; standard; challenging. At first easy.
+- **Sectors:** 1, 3 or 5. At first 5.
+- **Moves:** simple; advanced. At first simple.
+- **Challengers at once:** none; 1; 2. At first 2.
+- **Time limit:** on at first
+- **Practice:** Walking; Finding tokens; Reading windups; One challenger; Two
+  challengers; Practice guide.
 
 ## Settings
 
