@@ -52,12 +52,12 @@ New to the game? Open Help, then Learn the sounds.
 | G | Tokens and exits in sight, and how many tokens you still need |
 | D | Challengers in sight |
 | B | What is up, down, left and right of you, and fences in sight |
-| L | Where you are |
+| W | Where you are |
 | S | Score and sector |
 | E | Charge, energy and tries |
 | T | Time left |
 | K | Numbers of this walk |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 

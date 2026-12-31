@@ -91,7 +91,8 @@ def test_asking_never_changes_the_walk(app):
                     "on guard.",
         pygame.K_b: "Right: a blocker. Left: free. Up: a slow square. Down: "
                     "free.",
-        pygame.K_l: "Column 9 of 24, row 3 of 5.",
+        pygame.K_w: "Column 9 of 24, row 3 of 5.",
+            pygame.K_l: "Column 9 of 24, row 3 of 5.",
         pygame.K_s: "Score 0. Sector 1 of 5, Neon Plaza.",
         pygame.K_e: "Charge 100 of 100. Energy 100. 3 tries left.",
         pygame.K_t: "100 seconds left.",
